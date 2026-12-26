@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#18251f">
+<title>Тихая оранжерея</title>
+  <script type="module" crossorigin src="./assets/index-CKevqGP2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CTngrh0M.css">
+</head>
+<body>
+<div id="stage" aria-label="Трёхмерная оранжерея"></div>
+<div class="vignette" aria-hidden="true"></div>
+<div id="loading" role="status"><div class="loading-line"></div><span>Собираю оранжерею…</span></div>
+<header class="masthead">
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 30 34" fill="none"><path d="M2 31V15C2 7.8 7.8 2 15 2s13 5.8 13 13v16H2ZM15 2v29M2 17h26M8.5 5v26m13-26v26" stroke="currentColor" stroke-width="1"/></svg><span>Тихая<br>оранжерея</span></div>
+  <nav class="species" aria-label="Выбрать цветок"><button data-species="daisy" aria-pressed="true">Ромашка</button><button data-species="rose" aria-pressed="false">Роза</button></nav>
+  <button id="hud" class="hud" aria-controls="settings" aria-expanded="true" title="Скрыть панель (H)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none"><path d="M3 8h18M3 16h18M8 5v6m8 2v6" stroke="currentColor" stroke-width="1.3"/></svg><span>Скрыть панель</span></button>
+</header>
+<main class="plate">
+  <div class="specimen" aria-live="polite"><p id="latin" lang="la">Matricaria chamomilla</p><h1 id="title">Ромашка</h1></div>
+  <div class="plate-note" id="note">Золотые трубчатые цветки, собранные в спирали.</div>
+</main>
+<aside id="settings" class="settings" aria-label="Управление камерой">
+  <fieldset id="rose-stages" hidden><legend>Стадия розы</legend><div class="choices stages"><button data-bloom="2" aria-pressed="false">Бутон</button><button data-bloom="1" aria-pressed="false">Полуроспуск</button><button data-bloom="0" aria-pressed="true">Роспуск</button></div></fieldset>
+  <fieldset><legend>Ракурс</legend><div class="choices"><button data-view="macro" aria-pressed="true">Макро</button><button data-view="portrait" aria-pressed="false">Портрет</button><button data-view="whole" aria-pressed="false">Целиком</button></div></fieldset>
+  <fieldset><legend>Глубина резкости</legend><div class="choices"><button data-focus="soft" aria-pressed="true">Мягкая</button><button data-focus="clear" aria-pressed="false">Глубокая</button></div></fieldset>
+  <button id="tour" aria-pressed="false" class="tour"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none"><path d="M7 4.5 15 10l-8 5.5z" stroke="currentColor" stroke-width="1.2"/></svg><span>Пролёт камеры</span></button>
+  <p class="help">Перетащи — повернуть<br>Прокрути — приблизить</p>
+</aside>
+<div class="underlay" aria-hidden="true"></div>
+</body>
+</html>
